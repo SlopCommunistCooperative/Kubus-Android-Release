@@ -1,0 +1,12 @@
+Categories:
+  - Writing
+License: GPL-3.0-only
+SourceCode: https://github.com/SlopCommunistCooperative/Meowmos-Android
+IssueTracker: https://github.com/SlopCommunistCooperative/Meowmos-Android/issues
+Name: Meowmos
+Summary: Write notes locally or sync with your Memos server
+Description: |-
+  Meowmos is an Android app for writing and organizing notes. Use it locally
+  or connect it to your own Memos server. Write offline and sync when you are
+  back online. Notes support Markdown, attachments, tags, and search.
+AllowedAPKSigningKeys: b7ce82cb7f341d0eac625f876719db7978f31479c571754e278faaaffa509e80
